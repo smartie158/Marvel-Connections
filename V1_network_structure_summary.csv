@@ -1,0 +1,14 @@
+Metric,Value
+Total Nodes,6403.0
+Mean Degree,53.596439169139465
+Median Degree,21.0
+Maximum Degree,1919.0
+Clustering Coefficient,0.78
+Average Path Length,2.6303075287410915
+Expected Random Clustering,0.008371827424108007
+Estimated Random Path Length,2.2013211455620776
+Clustering Ratio,93.16962241169307
+Path Length Ratio,1.1948767829918239
+Small-World Coefficient,77.974251184635
+Top 1% Character Count,65.0
+Top 1% Degree Share (%),17.772992441240408
